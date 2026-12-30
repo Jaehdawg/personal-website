@@ -1,4 +1,6 @@
 import '../styles/global.css';
+import '../styles/option-c.css';
+import '../styles/inquiry.css';
 import { GoogleAnalytics } from "nextjs-google-analytics";
 import type { AppProps } from 'next/app';
 
