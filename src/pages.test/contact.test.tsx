@@ -55,7 +55,7 @@ test.each([
     expect(await screen.findByRole("status")).toHaveTextContent(
       "Your message was sent"
     );
-    expect(fetchMock.mock.calls[0][0]).toBe("/api/submit");
+    expect(fetchMock.mock.calls[0][0]).toBe("/api/submit/");
     expect(JSON.parse(fetchMock.mock.calls[0][1].body)).toMatchObject({
       kind,
       message: "Test answer",
