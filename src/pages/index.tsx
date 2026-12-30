@@ -115,9 +115,12 @@ export default function Index() {
           </div>
           <div>
             <p>
-              I co-founded ProctorU, which helps schools and other organizations
-              run exams online. Today I invest in early-stage founders through
-              Techstars and bring both perspectives to the stage.
+              I co-founded ProctorU, which later became part of Meazure
+              Learning. I exited in a transaction valued at more than $500
+              million, and I’m proud of what our team built. Today I invest in
+              early-stage founders through Techstars. When I speak, I share what
+              broke as we grew, what we changed, and what I’d do differently
+              before a sale.
             </p>
             <p className="bio-links">
               <a
