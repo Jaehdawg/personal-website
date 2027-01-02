@@ -2,4 +2,5 @@
 module.exports = {
   siteUrl: 'https://www.mattjaeh.com',
   generateRobotsTxt: true,
+  exclude: ['/alabama-affordability', '/alabama-affordability/'],
 };
